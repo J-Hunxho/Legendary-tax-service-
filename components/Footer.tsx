@@ -8,7 +8,7 @@ const Footer: React.FC = () => {
         <div className="col-span-1 md:col-span-2">
           <div className="flex items-center gap-4 mb-8">
             <div className="bg-[#0B1436] p-2 rounded-lg border border-[#D4AF37]/40">
-              <img src="/legendary-logo.svg" alt="Legendary Tax Service logo" className="w-8 h-8" />
+              <img src="/legendary-shield.svg" alt="Legendary Tax Service logo" className="w-8 h-8" />
             </div>
             <div className="flex flex-col -space-y-1">
               <span className="font-serif text-2xl tracking-tight font-black text-white">LEGENDARY</span>
