@@ -21,14 +21,12 @@ const Header: React.FC<HeaderProps> = ({ onContactClick }) => {
       isScrolled ? 'bg-[#08164F]/95 backdrop-blur-md border-b border-[#D4AF37]/10 py-4 shadow-xl' : 'bg-transparent'
     }`}>
       <div className="max-w-7xl mx-auto flex justify-between items-center">
-        <div className="flex items-center gap-4 group cursor-pointer">
-          <div className="bg-[#0B1436] p-2 rounded-xl border border-[#D4AF37]/40 shadow-[0_0_15px_rgba(212,175,55,0.2)] group-hover:shadow-[0_0_25px_rgba(212,175,55,0.45)] transition-all">
-            <img src="/legendary-logo.svg" alt="Legendary Tax Service logo" className="w-8 h-8" />
-          </div>
-          <div className="flex flex-col -space-y-1">
-            <span className="font-serif text-xl tracking-tight font-black text-white group-hover:text-[#D4AF37] transition-colors">LEGENDARY</span>
-            <span className="text-[10px] tracking-[0.4em] text-[#D4AF37] uppercase font-bold">Tax Service</span>
-          </div>
+        <div className="group cursor-pointer">
+          <img
+            src="/legendary-wordmark.svg"
+            alt="Legendary Tax Service"
+            className="h-14 w-auto rounded-md border border-[#D4AF37]/20 shadow-[0_0_18px_rgba(212,175,55,0.2)] group-hover:shadow-[0_0_26px_rgba(212,175,55,0.4)] transition-all"
+          />
         </div>
 
         <nav className="hidden md:flex items-center gap-8 text-[10px] font-bold tracking-[0.3em] text-gray-400">
