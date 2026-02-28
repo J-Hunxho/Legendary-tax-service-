@@ -78,9 +78,12 @@ const Hero: React.FC<HeroProps> = ({ onCtaClick }) => {
               className="object-cover w-full h-full opacity-60 grayscale"
             />
             <div className="absolute inset-0 bg-gradient-to-tr from-[#08164F] via-transparent to-[#D4AF37]/5"></div>
-            <div className="absolute top-8 left-8 flex items-center gap-3 bg-[#08164F]/70 border border-[#D4AF37]/30 rounded-full px-4 py-2">
-              <img src="/legendary-shield.svg" alt="Legendary Tax Service shield" className="w-8 h-8" />
-              <span className="text-[10px] tracking-[0.3em] text-[#D4AF37] font-black uppercase">Legendary</span>
+            <div className="absolute top-8 left-8 bg-[#08164F]/70 border border-[#D4AF37]/30 rounded-2xl px-4 py-2">
+              <img
+                src="/legendary-wordmark.svg"
+                alt="Legendary Tax Service"
+                className="h-10 w-auto rounded-md border border-[#D4AF37]/20 shadow-[0_0_18px_rgba(212,175,55,0.2)]"
+              />
             </div>
             <div className="absolute top-12 right-12 w-32 h-32 border-t-2 border-r-2 border-[#D4AF37]/40 rounded-tr-3xl"></div>
             <div className="absolute bottom-12 left-12 w-32 h-32 border-b-2 border-l-2 border-[#D4AF37]/40 rounded-bl-3xl"></div>

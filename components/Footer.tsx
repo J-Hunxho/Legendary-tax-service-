@@ -6,14 +6,12 @@ const Footer: React.FC = () => {
     <footer className="bg-[#08164F] py-24 px-6 border-t border-[#D4AF37]/10 relative z-10">
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-16">
         <div className="col-span-1 md:col-span-2">
-          <div className="flex items-center gap-4 mb-8">
-            <div className="bg-[#0B1436] p-2 rounded-lg border border-[#D4AF37]/40">
-              <img src="/legendary-shield.svg" alt="Legendary Tax Service logo" className="w-8 h-8" />
-            </div>
-            <div className="flex flex-col -space-y-1">
-              <span className="font-serif text-2xl tracking-tight font-black text-white">LEGENDARY</span>
-              <span className="text-[10px] tracking-[0.4em] text-[#D4AF37] uppercase font-bold">Tax Service</span>
-            </div>
+          <div className="mb-8 inline-block rounded-xl bg-[#0B1436] p-2 border border-[#D4AF37]/40">
+            <img
+              src="/legendary-wordmark.svg"
+              alt="Legendary Tax Service"
+              className="h-12 w-auto rounded-md border border-[#D4AF37]/20 shadow-[0_0_18px_rgba(212,175,55,0.2)]"
+            />
           </div>
           <p className="text-gray-500 max-w-sm leading-relaxed mb-10 font-light">
             Providing the Gold Standard of tax preparation to the community. Your wealth is legendary; we're here to protect it with precision and care.
